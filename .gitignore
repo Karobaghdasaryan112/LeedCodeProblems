@@ -1,0 +1,79 @@
+# Build folders
+bin/
+obj/
+
+# NuGet
+packages/
+*.nupkg
+
+# Rider
+.idea/
+*.sln.iml
+*.iml
+
+# ReSharper
+_ReSharper.Caches/
+*.DotSettings.user
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test results
+TestResults/
+
+# Coverage
+coverage/
+coverage.*
+*.coverage
+*.coveragexml
+
+# Publish
+publish/
+
+# Generated files
+Generated/
+
+# Temporary files
+tmp/
+temp/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Profiling
+*.psess
+*.vsp
+*.vspx
+
+# Azure
+*.azurePubxml
+
+# IIS Express
+applicationhost.config
+
+# Node.js (if your solution contains frontend projects)
+node_modules/
+
+# VS Code
+.vscode/
+
+# Secrets
+appsettings.Development.json
+secrets.json
+
+# Backup files
+*.bak
+*.orig
